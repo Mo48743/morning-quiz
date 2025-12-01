@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Motivation App 🌅</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <h1>🌞 Morning Motivation Quiz</h1>
+
+    <!-- Name input -->
+    <div id="name-box">
+        <p>What's your name?</p>
+        <input type="text" id="user-name" placeholder="Enter your name">
+        <button id="start-btn">Start ➡️</button>
+    </div>
+
+    <!-- Quiz Box -->
+    <div id="question-box" class="hidden">
+        <h2 id="question">Question</h2>
+        <div id="mood-emoji"></div>
+        <div id="answer-buttons"></div>
+    </div>
+
+    <button id="next-btn" class="hidden">Next ➡️</button>
+
+    <!-- Final Box -->
+    <div id="final-box" class="hidden">
+        <h2>✨ Your Morning Prediction</h2>
+        <p id="final-message"></p>
+        <p id="daily-tip"></p>
+        <button id="share-btn">Copy Message 📋</button>
+        <button onclick="location.reload()">Restart 🔄</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

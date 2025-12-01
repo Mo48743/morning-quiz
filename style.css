@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(to bottom, #fff8e7, #ffe0b3);
+    transition: background 1s;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    position: relative;
+}
+
+h1 {
+    color: #ff9900;
+    margin-bottom: 20px;
+}
+
+.hidden { display: none; }
+
+#question {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+#answer-buttons .btn {
+    background: #f1f1f1;
+    padding: 12px;
+    margin: 8px 0;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#answer-buttons .btn:hover {
+    background: #ffe2b3;
+}
+
+#next-btn, #start-btn, #share-btn {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #ff9900;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#next-btn:hover, #start-btn:hover, #share-btn:hover {
+    background: #e68a00;
+}
+
+#mood-emoji {
+    font-size: 50px;
+    margin: 10px 0;
+}
+
+#daily-tip {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+.confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: gold;
+    top: -10px;
+    animation: fall 2s linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(600px) rotate(360deg);
+        opacity: 0;
+    }
+}
